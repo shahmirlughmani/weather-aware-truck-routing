@@ -2,6 +2,8 @@
 
 A React + Django app that helps a truck driver pick the safest route for a trip. It finds three route options, checks the forecast at every checkpoint **for the moment the truck will be there**, scores the weather against the load, and recommends a route.
 
+**Live demo:** https://weather-aware-truck-routing-roan.vercel.app
+
 ![Three route options from Denver to Chicago, scored against a wind storm](docs/screenshot.jpg)
 
 *Denver → Chicago with a 45,000 lb load, departing into a Plains wind storm. Every route crosses No-Travel wind for that load, so the app says not to travel as planned and names the least exposed route.*
