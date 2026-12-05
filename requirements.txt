@@ -1,2 +1,6 @@
-# Read by Vercel when it builds the API function (api/index.py).
--r backend/requirements.txt
+# Runtime dependencies of the Django API.
+# Kept at the repository root because Vercel installs from here when it builds api/index.py.
+Django==6.1.4
+djangorestframework==3.18.3
+django-cors-headers==4.9.0
+httpx==0.29.0
