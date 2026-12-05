@@ -1,0 +1,2 @@
+# Read by Vercel when it builds the API function (api/index.py).
+-r backend/requirements.txt

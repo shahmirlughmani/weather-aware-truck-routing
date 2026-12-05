@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Local configuration and tooling
+.env
+.env.*
+!.env.example
+.vercel/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Speaking notes for the walkthrough video (not part of the submission)
+LOOM_SCRIPT.md
